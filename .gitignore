@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data generada
+data/
+
+# Docker volumes locales
+postgres_data/
+mongo_data/
+redis_data/
+es_data/
+pgvector_data/
