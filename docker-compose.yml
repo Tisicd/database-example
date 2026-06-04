@@ -6,13 +6,11 @@ services:
     image: postgres:15
     container_name: demo_postgres
     environment:
+      POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password
       POSTGRES_DB: postgres
-      LANG: en_US.utf8
-      LC_ALL: en_US.utf8
-      POSTGRES_INITDB_ARGS: "--locale=en_US.UTF-8 --auth-host=scram-sha-256 --auth-local=scram-sha-256"
     ports:
-      - "5432:5432"
+      - "55432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -26,13 +24,13 @@ services:
     image: pgvector/pgvector:pg16
     container_name: demo_pgvector
     environment:
-      POSTGRES_PASSWORD: demo
+      POSTGRES_PASSWORD: password
       POSTGRES_DB: postgres
       LANG: en_US.utf8
       LC_ALL: en_US.utf8
       POSTGRES_INITDB_ARGS: "--locale=en_US.UTF-8"
     ports:
-      - "5433:5432"
+      - "55433:5432"
     volumes:
       - pgvector_data:/var/lib/postgresql/data
 

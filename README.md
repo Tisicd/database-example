@@ -40,7 +40,7 @@ db_demo/
 
 ```bash
 # Crear entorno virtual
-python -m venv venv
+py -3.12 -m venv venv   
 
 # Activar entorno virtual
 .\venv\Scripts\activate

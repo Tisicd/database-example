@@ -22,9 +22,9 @@ print("="*60)
 
 # ─── CONEXIÓN ─────────────────────────────────────────────────────
 conn = psycopg2.connect(
-    host="localhost", port=5433,
-    options="-c client_encoding=UTF8",  # Fix Windows UnicodeDecodeError
-    dbname="postgres", user="postgres", password="demo"
+    host="localhost", port=55433,
+    options="-c client_encoding=UTF8", # Fix Windows UnicodeDecodeError
+    dbname="postgres", user="postgres", password="password"
 )
 conn.autocommit = True
 cur = conn.cursor()
